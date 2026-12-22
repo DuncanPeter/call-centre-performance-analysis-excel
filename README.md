@@ -8,7 +8,7 @@ The analysis was conducted using Microsoft Excel, with data cleaning, PivotTable
 
 ## Dashboard Preview
 
-![Call Centre Performance Dashboard](./call-centre-dashboard.png.png)
+![Call Centre Performance Dashboard](./call-centre-dashboard.png)
 
 ## Tools and Techniques
 
